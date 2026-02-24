@@ -1,0 +1,4 @@
+CCSTMT
+*.o
+*.so
+*.dll
